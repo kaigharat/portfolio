@@ -8,7 +8,7 @@ const rootDir = path.dirname(fileURLToPath(import.meta.url))
 
 export default defineConfig({
   // Keep GitHub Pages deployment working while local development uses '/'.
-  base: process.env.GITHUB_ACTIONS ? '/checkport/' : '/',
+  base: process.env.GITHUB_ACTIONS ? '/portfolio/' : '/',
   plugins: [react(), tailwindcss()],
   resolve: {
     alias: {
