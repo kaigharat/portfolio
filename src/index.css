@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'DM Sans', system-ui, sans-serif;
+  --font-display: 'Space Grotesk', 'DM Sans', sans-serif;
+  --font-mono: 'DM Mono', ui-monospace, monospace;
+  --color-ink: #090708;
+  --color-panel: #151012;
+  --color-line: #332027;
+  --color-paper: #F7F2F0;
+  --color-muted: #B7A9AD;
+  --color-signal: #D64A5B;
+  --color-ice: #F08A8E;
+  --color-subtle: #1B1417;
+  --color-tint: #21171B;
+  --color-edge: #57313A;
+  --color-art: #160E11;
+  --color-action: #B52F43;
+  --color-action-hover: #D04457;
+  --color-action-text: #FFF8F6;
+  --color-hero-start: #E35B68;
+  --color-hero-end: #8E1D35;
+  --color-accent-violet: #8E1D35;
+  --color-accent-cyan: #D64A5B;
+  --animate-float: float 12s ease-in-out infinite alternate;
+}
+@keyframes float { from { transform: translateY(0) rotate(0deg); } to { transform: translateY(-16px) rotate(1deg); } }
+@layer base {
+  html { color-scheme: dark; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; scroll-behavior: smooth; }
+  body { margin: 0; background: var(--color-ink); color: var(--color-paper); font-family: var(--font-sans); font-weight: 400; line-height: 1.6; }
+  ::selection { background: #8E1D35; color: #fff; }
+  :where(a,button,input,select,textarea,summary,[role='button'],[role='tab']):focus-visible { outline: 2px solid #F08A8E; outline-offset: 3px; }
+  @media (prefers-reduced-motion: reduce) { *,*::before,*::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; transition-duration: .01ms !important; } }
+}
+@layer utilities {
+  .text-balance { text-wrap: balance; }
+  .film-grain { background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='.035'/%3E%3C/svg%3E"); }
+  .hero-gradient { background: radial-gradient(ellipse at 50% 35%, rgba(142,29,53,.26), transparent 58%), radial-gradient(ellipse at 82% 78%, rgba(214,74,91,.10), transparent 44%); }
+}
