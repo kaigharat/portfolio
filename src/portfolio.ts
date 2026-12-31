@@ -1,4 +1,4 @@
-export const email = 'gharatka@gmail.com'
+export const email = 'gharatkaivalya@gmail.com'
 export const github = 'https://github.com/kaigharat'
 export const linkedin = 'https://www.linkedin.com/in/kaivalya-gharat-296704202/'
 
